@@ -1,0 +1,13 @@
+Mables (object class `mable`) are produced by tidy modelling functions.
+The object class is built on top of a tibble.
+
+They contain at least one column containing model objects which is referenced to by the `model` quosure attribute.
+
+A typical `mable` also contains a tibble/tsibble column which corresponds to the dataset used to produce the model.
+# A mable 4 x 3
+# Keys:      Sensor [3]
+   Sensor                        x         .model 
+   <chr>                         <tsibble> <fasster>
+ 1 Birrarung Marr                <tsibble> <fasster>
+ 2 QV Market-Elizabeth St (West) <tsibble> <fasster>
+ 3 Southern Cross Station        <tsibble> <fasster> 
