@@ -14,3 +14,5 @@ A typical `fable` also contains a tibble/tsibble columns which corresponds to th
  2 QV Market-Elizabeth St (West) <tsibble> <fasster> <forecast>
  3 Southern Cross Station        <tsibble> <fasster> <forecast>
 ```
+
+If there is a single row, also print the forecasts below the table.
