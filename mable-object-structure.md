@@ -9,7 +9,7 @@ A typical `mable` also contains a tibble/tsibble column which corresponds to the
 # A mable 4 x 3
 # Keys:      Sensor [3]
    Sensor                        x         .model 
-   <chr>                         <tsibble> <fasster>
+   <chr>                         <tsibble> <model>
  1 Birrarung Marr                <tsibble> <fasster>
  2 QV Market-Elizabeth St (West) <tsibble> <fasster>
  3 Southern Cross Station        <tsibble> <fasster> 
