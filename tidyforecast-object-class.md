@@ -1,1 +1,1 @@
-Contains only time index and distribution function which takes a level and outputs hilo intervals
+Based on a tsibble object, which contains a POSIXct index column, mean forecast column, and distribution function (which takes the level as an argument, and returns a hilo object)
