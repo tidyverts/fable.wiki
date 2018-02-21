@@ -13,3 +13,5 @@ A typical `mable` also contains a tibble/tsibble column which corresponds to the
  2 QV Market-Elizabeth St (West) <tsibble> <fasster>
  3 Southern Cross Station        <tsibble> <fasster> 
 ```
+
+If there is a single row, also print the model below the table.
