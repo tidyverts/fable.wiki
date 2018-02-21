@@ -6,8 +6,7 @@ They contain at least one column containing model objects which is referenced to
 A typical `mable` also contains a tibble/tsibble column which corresponds to the dataset used to produce the model.
 ```R
 > tsibble::pedestrian %>% fasster::fasster(Count ~ poly(1) + trig(24))
-# A mable 4 x 3
-# Keys:      Sensor [3]
+# A mable: 4 x 3
    Sensor                        x         .model 
    <chr>                         <tsibble> <model>
  1 Birrarung Marr                <tsibble> <fasster>
