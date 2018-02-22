@@ -15,12 +15,16 @@ data %>% ARIMA() equivalent to auto.arima()
 
 ```
 data %>% 
-  ETS(BoxCox(y, lambda=0.3) ~ trend(A, damped=FALSE, betarange=c(0.05,0.15)) + season(N))
+  ETS(BoxCox(y, lambda=0.3) ~ trend(A, damped=FALSE, betarange=c(0.05,0.15)) + 
+      season(A))
 
 Defaults: error(Z), trend(N), season(N), if a formula
           error(Z), trend(Z), season(Z) if no formula 
 
 data %>% ETS() equivalent to ets()
+
+How to include multiplicative trend in automatic modelling?
+data %>% ETS(allow.multiplicative.trend=TRUE)
 ```
 
 Other model functions
