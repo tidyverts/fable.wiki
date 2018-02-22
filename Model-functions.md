@@ -15,7 +15,7 @@ data %>% ARIMA() equivalent to auto.arima()
 
 ```
 data %>% 
-  ETS(BoxCox(y, lambda=0.3) ~ error(A) + trend(A, damped=FALSE, betarange=c(0.05,0.15)) + season(N))
+  ETS(BoxCox(y, lambda=0.3) ~ trend(A, damped=FALSE, betarange=c(0.05,0.15)) + season(N))
 
 Defaults: error(Z), trend(N), season(N), if a formula
           error(Z), trend(Z), season(Z) if no formula 
