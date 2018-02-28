@@ -1,1 +1,0 @@
-Set up so that several different model types can exist in a single column.
