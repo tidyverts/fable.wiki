@@ -2,7 +2,7 @@ What should we call this?
 
  * tidyforecast
  * fable
- * foresight
+ * ~~foresight~~ (foreSIGHT is currently submitted for CRAN review)
  * forecast2
 
  * next
