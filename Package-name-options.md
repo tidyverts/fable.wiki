@@ -1,7 +1,7 @@
 What should we call this?
 
  * tidyforecast
- * fable
+ * ~~fable~~ (https://github.com/benjaminrich/fable)
  * ~~foresight~~ (foreSIGHT is currently submitted for CRAN review)
  * forecast2
 
