@@ -27,6 +27,35 @@ How to include multiplicative trend in automatic modelling?
 data %>% ETS(allow.multiplicative.trend=TRUE)
 ```
 
+
+## TSLM/LM
+
+```
+data %>% 
+  LM(f(y) ~ 1)
+
+Defaults: 
+```
+
+
+## RW, NAIVE, SNAIVE
+```
+data %>% 
+  RW(f(y) ~ lag(f(y, 12) + drift))
+
+Defaults: 
+```
+
+## THETA
+```
+data %>% 
+  THETA(f(y))
+
+Defaults: 
+```
+
+
+
 Other model functions
 
 ```
