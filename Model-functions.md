@@ -41,7 +41,7 @@ Defaults:
 ## RW, NAIVE, SNAIVE
 ```
 data %>% 
-  RW(f(y) ~ lag(f(y, 12) + drift))
+  RW(f(y) ~ lag(f(y, 12) + drift()))
 
 Defaults: 
 ```
