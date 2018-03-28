@@ -34,7 +34,7 @@ data %>% ETS(allow.multiplicative.trend=TRUE)
 data %>% 
   LM(f(y) ~ 1)
 
-Defaults: 
+Defaults: constant only?
 ```
 
 
@@ -43,7 +43,7 @@ Defaults:
 data %>% 
   RW(f(y) ~ lag(f(y, 12) + drift()))
 
-Defaults: 
+Defaults: lag=1 and no drift.
 ```
 
 ## THETA
@@ -59,15 +59,7 @@ Defaults:
 Other model functions
 
 ```
-data %>%
-  naive() %>%
-  forecast()
-
-naive
-random_walk
 croston
 cubicspline
 stlm
-theta
-average
 ```
