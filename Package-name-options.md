@@ -1,9 +1,8 @@
 What should we call this?
 
  * tidyforecast
+ * castaway
  * fibble
- * foible
- * forble
  * forecastable
  * forecastibble
  * ~~fable~~ (https://github.com/benjaminrich/fable)
