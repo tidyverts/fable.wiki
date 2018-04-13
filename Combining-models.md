@@ -11,6 +11,8 @@ data %>%
 2 season  <tsibble [72 × 2]> <S3: SNAIVE>
 ```
 
+Forecast method has `recombine` option to forecast individually without recombining.
+
 ## Boosted models (Dynamic regression, NNETAR)
 ```r
 data %>%
