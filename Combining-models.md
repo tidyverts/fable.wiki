@@ -5,7 +5,7 @@ data %>%
   modelcomponents(ETS(seasadj), SNAIVE(season))
 
 # A tibble: 2 x 3
-  split   data               model       
+  comp    data               model       
   <chr>   <list>             <list>      
 1 seasadj <tsibble [72 × 2]> <S3: ETS>   
 2 season  <tsibble [72 × 2]> <S3: SNAIVE>
