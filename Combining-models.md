@@ -2,7 +2,7 @@
 ```r 
 data %>%
   STL(f(y) ~ trend(window = t.window) + season(window = s.window)) %>%
-  modelsplit(ETS(seasadj) + SNAIVE(season))
+  modelcomponents(ETS(seasadj), SNAIVE(season))
 
 # A tibble: 2 x 3
   split   data               model       
