@@ -1,12 +1,12 @@
 What should we call this?
 
- * tidyforecast
- * castaway
+ * castaway. But see https://castawayforecasting.com/
  * fibble
  * forecastable
  * forecastibble
  * ~~fable~~ (https://github.com/benjaminrich/fable)
  * ~~foresight~~ (foreSIGHT is currently submitted for CRAN review)
+ * tidyforecast
  * forecast2
 
  * next
