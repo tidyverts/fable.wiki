@@ -1,10 +1,11 @@
 What should we call this?
 
+ * fable. But see https://github.com/benjaminrich/fable
  * castaway. But see https://castawayforecasting.com/
+ * whatnext
  * fibble
  * forecastable
  * forecastibble
- * ~~fable~~ (https://github.com/benjaminrich/fable)
  * ~~foresight~~ (foreSIGHT is currently submitted for CRAN review)
  * tidyforecast
  * forecast2
