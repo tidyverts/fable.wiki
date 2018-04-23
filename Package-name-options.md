@@ -5,6 +5,7 @@ What should we call this?
  * whatnext
  * next
  * tidyforecast
+ * foresee
  * forecast2
  * forecastable
  * forecastibble
