@@ -4,15 +4,13 @@ What should we call this?
  * castaway. But see https://castawayforecasting.com/
  * whatnext
  * next
-
- * fibble
- * forecastable
- * forecastibble
- * ~~foresight~~ (foreSIGHT is currently submitted for CRAN review)
  * tidyforecast
  * forecast2
- * futures
+ * forecastable
+ * forecastibble
 
+ * futures
+ * fibble
  * oracle
  * phicast
  * fivecast 
