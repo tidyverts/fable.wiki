@@ -15,7 +15,7 @@ However, a mid-level API, which allows for advanced users who would like to manu
 ToDo: there's room for improving the `period` API.
 
 ## Mable and fable
-Key variables serve the linking between tsibble, and mable/fable. In order words, the `key` is sufficient to link from mable/fable back to the data input; saving data input in the mable/fable is discouraged. A `mable` (in header; class `mbl`) contains columns "key" and `.model` (e.g. `<ETS>` in cells). A `fable` (in header; class `fbl`) contains columns "key" and `.forecast` (`<fct>` in cells).
+Key variables serve the linking between tsibble, and mable/fable. In order words, the `key` is sufficient to link from mable/fable back to the data input; saving data input in the mable/fable is discouraged. A `mable` (in header; class `mbl`) contains columns "key" and `.model / <mdl>` (e.g. `<ETS>` in cells). A `fable` (in header; class `fbl`) contains columns "key" and `.forecast / <fct>` (`<tsibble*>` in cells).
 
 The components of model objects hasn't been clearly defined in anywhere yet. It deviates from one model to another. But it should be minimally sufficient. Regarding organising odds and bits in `<ETS>` or other models, `group_data()` in **dplyr**-dev sets a nice example. S3 generics from **broom** can be dynamically registered, so that **broom** is a weak dependency. `tidy()`/`glance()`/`augment()` extracts the corresponding components and returns a tsibble.
 
@@ -68,4 +68,8 @@ ToDo
 ## Advanced forecasting
 
 ToDo
+
+
+
+
 
