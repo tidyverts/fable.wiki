@@ -8,16 +8,18 @@ In spirit of "tidy modelling", the development of **fable** sheds the light on "
 
 Yes. Large collections of time series more often occur to us for analysing and forecasting. There also exists a large number of event data (actions/states associated with a timestamp) in the corporate world and in the wild, for example flights and accidents data I've worked with recently. Event data naturally fits into the tsibble structure, and they can be aggregated in many ways to an extent that can be forecast. Data analysts, who are not familiar with time series, would slide into time series analysis sooner or later. Independent forecasting for multiple time series is a reasonable default. It is easier for new users to work with high-level API in the beginning.
 
-However, a mid-level API, which allows for advanced users who would like to manually specify the model setups for multiple time series, should also be available.
+However, a mid-level API, which allows advanced users to manually specify the model setups for multiple time series with **purrr**, should also be available and encouraged.
 
 ## Model API
+
+Using formula interface to specify the model is a great feature. The main arguments so far look great to me. Argument `...` involving model tuning should be replaced with `control`.
 
 ToDo: there's room for improving the `period` API.
 
 ## Mable and fable
 Key variables serve the linking between tsibble, and mable/fable. In order words, the `key` is sufficient to link from mable/fable back to the data input; saving data input in the mable/fable is discouraged. A `mable` (in header; class `mbl`) contains columns "key" and `.model / <mdl>` (e.g. `<ETS>` in cells). A `fable` (in header; class `fbl`) contains columns "key" and `.forecast / <fct>` (`<tsibble*>` in cells).
 
-The components of model objects hasn't been clearly defined in anywhere yet. It deviates from one model to another. But it should be minimally sufficient. Regarding organising odds and bits in `<ETS>` or other models, `group_data()` in **dplyr**-dev sets a nice example. S3 generics from **broom** can be dynamically registered, so that **broom** is a weak dependency. `tidy()`/`glance()`/`augment()` extracts the corresponding components and returns a tsibble.
+The components of model objects hasn't been clearly defined in anywhere yet. It differs from one model to another. But it should be minimally sufficient. Regarding organising odds and bits in `<ETS>` or other models, `group_data()` in **dplyr**-dev sets a nice example. S3 generics from **broom** can be dynamically registered, so that **broom** remains a weak dependency. `tidy()`/`glance()`/`augment()` extracts the corresponding components and returns a tsibble.
 
 ```r
 pedestrian %>% 
@@ -32,7 +34,7 @@ pedestrian %>%
 #> 4 Southern Cross Station        <ETS(A,N,A)>
 ```
 
-With respect to the `fable` structure, column `.forecast` is a list-columns `<fct>` that contains columns future "index" and `.fcast`, `.PI_80` `.PI_95`. Users could use `unnest(fable)` to get a tsibble including the predictions in cells.
+With respect to the `fable` structure, column `.forecast` is a list-columns `<fct>` that contains columns future `Date_Time` and `Count`, `.PI_80` `.PI_95`. Users could use `unnest(fable)` to get a tsibble including the predictions in cells.
 
 ```r
 pedestrian %>% 
@@ -49,6 +51,20 @@ pedestrian %>%
 ## where `tsibble*` is a "fbl_ts".
 ```
 
+## Visualising forecast
+
+The suggested visuals code is
+
+```r
+ggplot(pedestrian, aes(x = Date_Time, y = Count)) +
+  geom_line() +
+  geom_forecast(data = fbl) +
+  facet_wrap(~ Sensor)
+```
+
+This clearly suggests that `geom_forecast()` provides an additional data and graphic layer to the data input. 
+
+
 ## Forecasting performance
 
 ToDo:
@@ -56,10 +72,6 @@ ToDo:
 * `accurary(train, test)`
 * `accuracy.fbl`
 * `accurary.fbl_ts`
-
-## `geom_forecast`
-
-ToDo
 
 ## Reporting
 
