@@ -1,4 +1,4 @@
-## The motivation
+## Motivation
 The **tidyverts** aims to bridge the gap between the **tidyverse** and time series analysis. In particular, the **fable** package attempts to implement "tidy" models in the time-based domain, as a tidy renovation of the **forecast** package. The concept of tidy modelling has been evolving from **broom**, to **modelr**, to **tidymodels** in the R community. [The model implementation principles](https://tidymodels.github.io/model-implementation-principles/) provides the most recent "tidy modelling" principles in terms of user interfaces, model objects, and output structures.
 
 In spirit of "tidy modelling", the development of **fable** sheds the light on "tidy forecasting" and brings a new perspective to forecasting practice and teaching. The goal of **fable** is to provide a cohesive and coherent framework, as well as a transparent and human-friendly workflow for time series forecasting.
