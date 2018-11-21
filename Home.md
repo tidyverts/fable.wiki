@@ -1,1 +1,1 @@
-Welcome to the tidyforecast wiki!
+Welcome to the fable wiki!
