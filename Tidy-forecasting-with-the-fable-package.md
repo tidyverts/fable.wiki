@@ -23,7 +23,7 @@ The components of model objects hasn't been clearly defined in anywhere yet. It 
 
 ```r
 pedestrian %>% 
-  ETS(Count)
+  model(ETS(Count))
 #> # A mable: 4 x 2 [1h]
 #> # Key:     Sensor [4]
 #>  Sensor                         .model     
@@ -38,7 +38,7 @@ With respect to the `fable` structure, column `.forecast` is a list-columns `<fc
 
 ```r
 pedestrian %>% 
-  ETS(Count) %>% 
+  model(ETS(Count)) %>% 
   forecast()
 #> # A fable: 4 x 2 [1h]
 #> # Key:     Sensor [4]
@@ -63,25 +63,3 @@ ggplot(pedestrian, aes(x = Date_Time, y = Count)) +
 ```
 
 This clearly suggests that `geom_forecast()` provides an additional data and graphic layer to the data input. 
-
-
-## Forecasting performance
-
-ToDo:
-
-* `accurary(train, test)`
-* `accuracy.fbl`
-* `accurary.fbl_ts`
-
-## Reporting
-
-ToDo
-
-## Advanced forecasting
-
-ToDo
-
-
-
-
-
